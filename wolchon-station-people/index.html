@@ -11,6 +11,38 @@ button:focus-visible,a:focus-visible{outline:3px solid #bf995a;outline-offset:3p
 header,header *,nav,.hero,.hero *, .brand { -webkit-user-select:none;user-select:none;-webkit-touch-callout:none; }
 /* 작품 본문 및 해설은 독자가 복사할 수 있도록 유지 */
 #verse,#comment,.verse,.poem,.crittext,.page,blockquote { -webkit-user-select:text;user-select:text; }
+
+/* 월촌역 지하철 이미지 상단: 기존 모자이크 지하철역 이미지 재사용 */
+.hero{
+  isolation:isolate;
+  background-color:#1c3337;
+  background-image:
+    linear-gradient(90deg,rgba(11,25,30,.84) 0%,rgba(11,26,29,.72) 43%,rgba(13,32,36,.46) 100%),
+    url('./assets/wolchon-mosaic-station.svg');
+  background-position:center,center 54%;
+  background-size:cover,cover;
+  background-repeat:no-repeat;
+  border-bottom:9px solid #a29a8d;
+  margin-bottom:17px;
+  box-shadow:
+    inset 0 -2px 0 rgba(239,223,192,.40),
+    0 4px 0 #d0c6b5,
+    0 8px 0 rgba(79,78,73,.40),
+    0 15px 24px rgba(33,39,38,.19);
+}
+.hero:before{content:none}
+.hero:after{content:"";pointer-events:none;position:absolute;inset:0;width:auto;height:auto;top:0;right:0;border:0;border-radius:0;transform:none;background:linear-gradient(180deg,rgba(0,0,0,.10),transparent 23%,rgba(0,0,0,.17));}
+.hero .eyebrow{color:#f4d8a7;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+.hero h1{color:#fff9ed;text-shadow:0 3px 13px rgba(0,0,0,.78)}
+.hero p{color:#f6f1e6;text-shadow:0 1px 5px rgba(0,0,0,.82)}
+@media(max-width:800px){
+ .hero{
+   background-image:linear-gradient(90deg,rgba(11,25,30,.89),rgba(11,26,29,.70)),url('./assets/wolchon-mosaic-station.svg');
+   background-position:center,58% center;
+   border-bottom-width:7px;
+   margin-bottom:14px;
+ }
+}
 </style></head><body><nav><div class="brand">明道齋 · 월촌역 사람들</div><div class="menu"><a href="#poets">세 시인</a><a href="#featured">월촌역의 시</a><a href="#guide">감상 안내</a></div></nav><header class="hero"><div><div class="eyebrow">MYEONGDOJAE DIGITAL LITERARY MUSEUM</div><h1>월촌역 사람들</h1><p>같은 공간에 모여 서로 다른 삶의 시간을 시로 남기는 세 시인. 시 원문과 문학평론, 낭독을 한 자리에서 만납니다.</p><a class="btn" href="#poets">세 시인 만나기</a><a class="btn outline" href="#featured">대표 시 감상</a></div></header><main>
 <section class="wrap"><div class="heading"><div class="eyebrow">ABOUT THE LITERARY MUSEUM</div><h2>세 사람의 시, 하나의 문학관</h2><div class="rule"></div><p>이성두·전진식·곽의영 시인의 작품을 모아 전하는 명도재의 온라인 문학관입니다. 각각의 문학관에서 작품의 원문을 읽고 해설을 살피며, 음성 낭독을 감상할 수 있습니다.</p></div></section>
 <section class="wrap" id="poets" style="padding-top:16px"><div class="heading"><div class="eyebrow">THREE POETS</div><h2>시인의 방으로 들어가다</h2><div class="rule"></div><p>한 편 한 편의 원문과 상세 해설은 시인별 문학관에서 감상할 수 있습니다.</p></div><div class="cards">
