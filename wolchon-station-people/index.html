@@ -18,7 +18,7 @@ header,header *,nav,.hero,.hero *, .brand { -webkit-user-select:none;user-select
   background-color:#1c3337;
   background-image:
     linear-gradient(90deg,rgba(11,25,30,.84) 0%,rgba(11,26,29,.72) 43%,rgba(13,32,36,.46) 100%),
-    url('./assets/wolchon-stainedglass-subway.svg');
+    url('./assets/wolchon-stainedglass-bright.svg');
   background-position:center,center 54%;
   background-size:cover,cover;
   background-repeat:no-repeat;
@@ -37,7 +37,7 @@ header,header *,nav,.hero,.hero *, .brand { -webkit-user-select:none;user-select
 .hero p{color:#f6f1e6;text-shadow:0 1px 5px rgba(0,0,0,.82)}
 @media(max-width:800px){
  .hero{
-   background-image:linear-gradient(90deg,rgba(11,25,30,.89),rgba(11,26,29,.70)),url('./assets/wolchon-stainedglass-subway.svg');
+   background-image:linear-gradient(90deg,rgba(11,25,30,.89),rgba(11,26,29,.70)),url('./assets/wolchon-stainedglass-bright.svg');
    background-position:center,58% center;
    border-bottom-width:7px;
    margin-bottom:14px;
@@ -169,6 +169,43 @@ footer{background:#e7e2d7;color:#58675c;border-top:1px solid #d4cbbd;padding:26p
  #featured .featuregrid>.art{width:100%;aspect-ratio:4/1}
  .poets-unified .card{padding:12px}
 }
+
+/* 밝은 한지와 스테인드글라스 최종 색채 */
+:root{--paper:#fffdf8;--ink:#49382a;--muted:#796959;--g:#9a7757;--dark:#ead8bf}
+html{background:#fffdf8}
+body{color:#49382a;background-color:#fffdf8;background-image:
+ radial-gradient(circle at 20% 25%,rgba(189,156,114,.035) 0 1px,transparent 1.6px),
+ repeating-linear-gradient(91deg,transparent 0 18px,rgba(183,156,126,.018) 19px,transparent 20px 34px);
+ background-size:21px 23px,auto}
+nav{background:#faf4e9;color:#604934;border-bottom:1px solid #e1d0b9;box-shadow:0 2px 7px rgba(125,93,58,.055)}
+nav .menu a{background:#fffcf6;border-color:#e5d5bf;color:#66513d}
+nav .menu a:hover{background:#f2e5d0}
+.hero{color:#49382a;background-color:#fff2d9;background-image:
+ linear-gradient(90deg,rgba(255,250,239,.83) 0%,rgba(255,250,240,.64) 52%,rgba(255,252,246,.38) 100%),
+ url('./assets/wolchon-stainedglass-bright.svg');
+ background-position:center,center;background-size:cover,cover;
+ border-bottom:8px solid #cbb18d;box-shadow:inset 0 -2px 0 #fffaf1,0 4px 0 #ecddc7,0 10px 18px rgba(126,100,72,.12)}
+.hero:after{background:linear-gradient(180deg,rgba(255,255,255,.12),transparent 48%,rgba(255,250,243,.16))}
+.hero h1{color:#573e2d;text-shadow:0 2px 3px rgba(255,252,243,.95),0 0 11px rgba(255,252,241,.98)}
+.hero .eyebrow{color:#69513a;text-shadow:0 1px 2px #fff7e9}
+.hero p,.hero .hero-visitor-note{color:#594637!important;text-shadow:0 1px 3px rgba(255,253,247,.95)!important}
+.hero .btn{background:#8b6749;color:#fffdf8;border:1px solid #805c3b}
+.hero .btn.outline{background:rgba(255,251,242,.88);color:#694c35;border:1px solid #ba9875}
+.museum-panel,.poets-unified,.unified-literary{background:#fffefa;border-color:#e7d9c7;box-shadow:0 4px 13px rgba(119,91,64,.06)}
+.poets-unified .heading h2,#featured .heading h2{color:#5a4231}
+.poets-unified .heading p,#featured .heading p{color:#786552}
+.poets-unified .card,.poets-unified .card:nth-child(2),.poets-unified .card:nth-child(3){background:#fffaf2;border-color:#e8dbc9}
+.poets-unified .card h3{color:#5b4330}
+.poets-unified .card p{color:#78634e}
+.poets-unified .card a{background:#967457;color:#fff}
+.poets-unified .card a:hover{background:#79583e}
+#featured{border-top-color:#e6d4bb}
+#featured .featuregrid>.art{background:#fff9ec;border-color:#dcc9ab!important}
+#featured .featured-poem blockquote{color:#4d382b}
+#featured #readPoem{background:#997858;color:#fff}
+#featured #stopPoem{background:#fff7e9;color:#72563c!important;border-color:#d5bfa4!important}
+footer{background:#f7efe3;border-top:1px solid #e6d6c1;color:#75624d}
+@media(max-width:800px){.hero{background-image:linear-gradient(90deg,rgba(255,251,244,.84),rgba(255,252,246,.62)),url('./assets/wolchon-stainedglass-bright.svg');background-position:center,57% center}}
 </style></head><body><nav><div class="brand">明道齋 · 월촌역 사람들</div><div class="menu"><a href="#poets">세 시인</a><a href="#featured">월촌역의 시</a></div></nav><header class="hero"><div><div class="eyebrow">MYEONGDOJAE DIGITAL LITERARY MUSEUM</div><h1>월촌역 사람들</h1><p>세 시인의 작품과 해설을 읽고 음성 낭독을 감상하세요.</p><a class="btn" href="#poets">세 시인 만나기</a><a class="btn outline" href="#featured">대표 시 감상</a><p class="hero-visitor-note">낭독은 브라우저 음성을 사용하며 기기에 따라 음질이 다를 수 있습니다. · 시 원문 저작권은 각 시인에게 있습니다.</p></div></header><main>
 <section class="wrap museum-intro" id="poets" aria-labelledby="museum-poets-title">
 <div class="museum-panel poets-unified unified-literary">
@@ -194,7 +231,7 @@ footer{background:#e7e2d7;color:#58675c;border-top:1px solid #d4cbbd;padding:26p
 차 한 잔
 다 비우고 나면
 어느덧 채워진
-빈칸 하나</blockquote><small>「빈칸」 · 이성두</small><div style="margin-top:18px"><button class="btn" id="readPoem" type="button">▶ 시 낭독 듣기</button><button class="btn outline" id="stopPoem" type="button" style="color:#315144;border-color:#97aa9b">■ 정지</button><p id="readStatus" aria-live="polite" style="color:#6b7a6e;font-size:13px">기기의 한국어 음성으로 낭독합니다.</p></div></div><div class="art" role="img" aria-label="지하철역과 지하철, 오가는 사람들이 화려한 모자이크와 스테인드글라스 색채로 표현된 시화"><img src="./assets/wolchon-stainedglass-panorama.svg" alt="가로로 긴 스테인드글라스 월촌역 승강장과 열차 풍경" loading="lazy" decoding="async" /></div></div></div></div></section>
+빈칸 하나</blockquote><small>「빈칸」 · 이성두</small><div style="margin-top:18px"><button class="btn" id="readPoem" type="button">▶ 시 낭독 듣기</button><button class="btn outline" id="stopPoem" type="button" style="color:#315144;border-color:#97aa9b">■ 정지</button><p id="readStatus" aria-live="polite" style="color:#6b7a6e;font-size:13px">기기의 한국어 음성으로 낭독합니다.</p></div></div><div class="art" role="img" aria-label="지하철역과 지하철, 오가는 사람들이 화려한 모자이크와 스테인드글라스 색채로 표현된 시화"><img src="./assets/wolchon-stainedglass-bright.svg" alt="가로로 긴 스테인드글라스 월촌역 승강장과 열차 풍경" loading="lazy" decoding="async" /></div></div></div></div></section>
 </main>
 <footer>월촌역 사람들 디지털 문학관 · 기획 및 웹 제작 명도재(明道齋) 이명우<br>이성두 · 전진식 · 곽의영 | © 각 시 원문 저작권자</footer>
 <script>'use strict';const poem=`월촌역 7번 출구 스타벅스
