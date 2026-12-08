@@ -138,16 +138,46 @@ footer{background:#e7e2d7;color:#58675c;border-top:1px solid #d4cbbd;padding:26p
 #featured .featuregrid>.art img{border-radius:7px}
 #featured .featuregrid{border:0;background:#fffdf8;box-shadow:none}
 @media(max-width:800px){#featured .featuregrid>.art{width:50%;max-width:none}}
+
+/* 문학관 및 대표시 한 장 통합 · 좁은 시 원고 · 가로 파노라마 */
+.unified-literary{background:#fffdfa}
+.museum-intro{padding-top:20px;padding-bottom:20px}
+#featured{margin-top:20px;padding-top:18px;border-top:1px solid #d8c9b6;background:transparent}
+#featured .heading{margin-bottom:8px}
+#featured .heading .eyebrow{font-size:10px;letter-spacing:.12em}
+#featured .heading h2{margin:5px 0;font-size:clamp(24px,3vw,32px)}
+#featured .heading p{font-size:13px;margin:4px auto;line-height:1.55}
+#featured .featuregrid{display:flex;flex-direction:column;align-items:center;gap:0;border:0;background:transparent;box-shadow:none}
+#featured .featuregrid>.featured-poem{width:100%;padding:10px 5px 10px;background:transparent;border:0;text-align:center}
+#featured .featured-poem blockquote{display:block;width:max-content;max-width:100%;margin:4px auto 10px;padding:0!important;border:0!important;text-align:left;font-size:clamp(15px,1.6vw,17px);line-height:1.72;white-space:pre-line;color:#4a392e}
+#featured .featured-poem>small{font-size:12px}
+#featured .featured-poem>div{margin-top:8px!important}
+#featured .featured-poem .btn{font-size:12px;padding:6px 12px;margin:3px}
+#featured #readStatus{font-size:11px!important;margin:6px 0}
+#featured .featuregrid>.art{display:block;order:1;box-sizing:border-box;width:100%;max-width:100%;aspect-ratio:1600/350;margin:12px auto 4px;border:1px solid #bfae98!important;border-radius:6px;overflow:hidden;padding:0;box-shadow:none;background:#e5d8c5}
+#featured .featuregrid>.art img{display:block;width:100%;height:100%;object-fit:cover;border-radius:0}
+.poets-unified .heading{margin-bottom:12px}
+.poets-unified .card{padding:13px 12px;gap:3px}
+.poets-unified .card h3{font-size:21px}
+.poets-unified .card .poem-count{font-size:13px}
+.poets-unified .card p{font-size:12px}
+.poets-unified .card a{font-size:12px;padding:7px 10px;margin-top:5px}
+.poets-unified .cards{gap:10px}
+@media(max-width:800px){
+ #featured{margin-top:16px;padding-top:15px}
+ #featured .featured-poem blockquote{font-size:15px;line-height:1.7}
+ #featured .featuregrid>.art{width:100%;aspect-ratio:4/1}
+ .poets-unified .card{padding:12px}
+}
 </style></head><body><nav><div class="brand">明道齋 · 월촌역 사람들</div><div class="menu"><a href="#poets">세 시인</a><a href="#featured">월촌역의 시</a></div></nav><header class="hero"><div><div class="eyebrow">MYEONGDOJAE DIGITAL LITERARY MUSEUM</div><h1>월촌역 사람들</h1><p>세 시인의 작품과 해설을 읽고 음성 낭독을 감상하세요.</p><a class="btn" href="#poets">세 시인 만나기</a><a class="btn outline" href="#featured">대표 시 감상</a><p class="hero-visitor-note">낭독은 브라우저 음성을 사용하며 기기에 따라 음질이 다를 수 있습니다. · 시 원문 저작권은 각 시인에게 있습니다.</p></div></header><main>
 <section class="wrap museum-intro" id="poets" aria-labelledby="museum-poets-title">
-<div class="museum-panel poets-unified">
+<div class="museum-panel poets-unified unified-literary">
 <div class="heading"><h2 id="museum-poets-title">세 사람의 시, 하나의 문학관</h2><p>이성두 · 전진식 · 곽의영 시인의 작품과 해설, 낭독을 만나보세요.</p></div>
 <div class="cards">
 <article class="card"><h3>이성두 시인</h3><p class="poem-count">시 12편</p><p>삶과 가족의 기억을 담은 서정시</p><a href="./lee-seongdu.html">문학관 입장 →</a></article>
 <article class="card"><h3>전진식 시인</h3><p class="poem-count">시 23편</p><p>계절과 일상에서 길어 올린 시</p><a href="./jeon-jinsik.html">문학관 입장 →</a></article>
 <article class="card"><h3>곽의영 시인</h3><p class="poem-count">시 13편</p><p>가족과 세월을 노래하는 따뜻한 시</p><a href="./gwak-uiyeong.html">문학관 입장 →</a></article>
-</div></div></section>
-<section class="feature" id="featured"><div class="wrap"><div class="museum-panel"><div class="heading"><div class="eyebrow">A POEM AT WOLCHON STATION</div><h2>월촌역 카페의 빈칸</h2><div class="rule"></div><p>이성두 시인 「빈칸」 · 월촌역이라는 장소와 사람의 만남을 잇는 시</p></div><div class="featuregrid"><div class="featured-poem"><blockquote>월촌역 7번 출구 스타벅스
+</div><div class="feature" id="featured"><div class="heading"><div class="eyebrow">A POEM AT WOLCHON STATION</div><h2>월촌역 카페의 빈칸</h2><div class="rule"></div><p>이성두 시인 「빈칸」 · 월촌역이라는 장소와 사람의 만남을 잇는 시</p></div><div class="featuregrid"><div class="featured-poem"><blockquote>월촌역 7번 출구 스타벅스
 월요일의 남자와
 차 한 잔 비우고
 잃어버린 말들
@@ -164,7 +194,7 @@ footer{background:#e7e2d7;color:#58675c;border-top:1px solid #d4cbbd;padding:26p
 차 한 잔
 다 비우고 나면
 어느덧 채워진
-빈칸 하나</blockquote><small>「빈칸」 · 이성두</small><div style="margin-top:18px"><button class="btn" id="readPoem" type="button">▶ 시 낭독 듣기</button><button class="btn outline" id="stopPoem" type="button" style="color:#315144;border-color:#97aa9b">■ 정지</button><p id="readStatus" aria-live="polite" style="color:#6b7a6e;font-size:13px">기기의 한국어 음성으로 낭독합니다.</p></div></div><div class="art" role="img" aria-label="지하철역과 지하철, 오가는 사람들이 화려한 모자이크와 스테인드글라스 색채로 표현된 시화"><img src="./assets/wolchon-mosaic-station.svg" alt="모자이크 빛으로 표현한 월촌역의 사람들, 지하철 승강장과 열차" loading="eager" decoding="async" onerror="this.onerror=null;this.src='./assets/wolchon-mosaic-station.svg'" /></div></div></div></div></section>
+빈칸 하나</blockquote><small>「빈칸」 · 이성두</small><div style="margin-top:18px"><button class="btn" id="readPoem" type="button">▶ 시 낭독 듣기</button><button class="btn outline" id="stopPoem" type="button" style="color:#315144;border-color:#97aa9b">■ 정지</button><p id="readStatus" aria-live="polite" style="color:#6b7a6e;font-size:13px">기기의 한국어 음성으로 낭독합니다.</p></div></div><div class="art" role="img" aria-label="지하철역과 지하철, 오가는 사람들이 화려한 모자이크와 스테인드글라스 색채로 표현된 시화"><img src="./assets/wolchon-stainedglass-panorama.svg" alt="가로로 긴 스테인드글라스 월촌역 승강장과 열차 풍경" loading="lazy" decoding="async" /></div></div></div></div></section>
 </main>
 <footer>월촌역 사람들 디지털 문학관 · 기획 및 웹 제작 명도재(明道齋) 이명우<br>이성두 · 전진식 · 곽의영 | © 각 시 원문 저작권자</footer>
 <script>'use strict';const poem=`월촌역 7번 출구 스타벅스
