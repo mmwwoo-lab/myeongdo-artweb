@@ -126,7 +126,11 @@ footer{background:#e7e2d7;color:#58675c;border-top:1px solid #d4cbbd;padding:26p
  #featured .featured-poem blockquote{padding-left:14px;font-size:16px;line-height:1.95}
  #featured .featuregrid>.art{width:100%;aspect-ratio:16/9}
 }
-</style></head><body><nav><div class="brand">明道齋 · 월촌역 사람들</div><div class="menu"><a href="#poets">세 시인</a><a href="#featured">월촌역의 시</a><a href="#guide">감상 안내</a></div></nav><header class="hero"><div><div class="eyebrow">MYEONGDOJAE DIGITAL LITERARY MUSEUM</div><h1>월촌역 사람들</h1><p>같은 공간에 모여 서로 다른 삶의 시간을 시로 남기는 세 시인. 시 원문과 문학평론, 낭독을 한 자리에서 만납니다.</p><a class="btn" href="#poets">세 시인 만나기</a><a class="btn outline" href="#featured">대표 시 감상</a></div></header><main>
+
+/* 상단 한 줄 이용 안내: 하단 중복 안내 삭제 */
+.hero .hero-visitor-note{max-width:760px;margin:11px auto 0;font-size:12px;line-height:1.55;color:#f0e7d6;text-shadow:0 1px 4px rgba(0,0,0,.8)}
+@media(max-width:800px){.hero .hero-visitor-note{font-size:11px;line-height:1.5;margin-top:9px}}
+</style></head><body><nav><div class="brand">明道齋 · 월촌역 사람들</div><div class="menu"><a href="#poets">세 시인</a><a href="#featured">월촌역의 시</a></div></nav><header class="hero"><div><div class="eyebrow">MYEONGDOJAE DIGITAL LITERARY MUSEUM</div><h1>월촌역 사람들</h1><p>세 시인의 작품과 해설을 읽고 음성 낭독을 감상하세요.</p><a class="btn" href="#poets">세 시인 만나기</a><a class="btn outline" href="#featured">대표 시 감상</a><p class="hero-visitor-note">낭독은 브라우저 음성을 사용하며 기기에 따라 음질이 다를 수 있습니다. · 시 원문 저작권은 각 시인에게 있습니다.</p></div></header><main>
 <section class="wrap museum-intro" id="poets" aria-labelledby="museum-poets-title">
 <div class="museum-panel poets-unified">
 <div class="heading"><h2 id="museum-poets-title">세 사람의 시, 하나의 문학관</h2><p>이성두 · 전진식 · 곽의영 시인의 작품과 해설, 낭독을 만나보세요.</p></div>
@@ -153,7 +157,7 @@ footer{background:#e7e2d7;color:#58675c;border-top:1px solid #d4cbbd;padding:26p
 다 비우고 나면
 어느덧 채워진
 빈칸 하나</blockquote><small>「빈칸」 · 이성두</small><div style="margin-top:18px"><button class="btn" id="readPoem" type="button">▶ 시 낭독 듣기</button><button class="btn outline" id="stopPoem" type="button" style="color:#315144;border-color:#97aa9b">■ 정지</button><p id="readStatus" aria-live="polite" style="color:#6b7a6e;font-size:13px">기기의 한국어 음성으로 낭독합니다.</p></div></div><div class="art" role="img" aria-label="지하철역과 지하철, 오가는 사람들이 화려한 모자이크와 스테인드글라스 색채로 표현된 시화"><img src="./assets/wolchon-mosaic-station.svg" alt="모자이크 빛으로 표현한 월촌역의 사람들, 지하철 승강장과 열차" loading="eager" decoding="async" onerror="this.onerror=null;this.src='./assets/wolchon-mosaic-station.svg'" /></div></div></div></div></section>
-<section class="wrap museum-guide" id="guide"><div class="museum-panel"><div class="heading"><div class="eyebrow">VISITOR GUIDE</div><h2>문학관 감상 안내</h2><div class="rule"></div></div><div class="notice"><strong>이용 안내</strong><p>시인별 입장 버튼을 눌러 각 문학관의 시 원문과 작품 해설을 감상하세요. 음성 낭독은 브라우저의 한국어 음성 합성 기능을 사용하므로 기기별 음질과 음성 종류가 다를 수 있습니다.</p><p>원문과 작품 해설은 기존 등록 자료를 기준으로 유지합니다. 시 원문은 각 시인의 저작물입니다.</p></div></div></section></main>
+</main>
 <footer>월촌역 사람들 디지털 문학관 · 기획 및 웹 제작 명도재(明道齋) 이명우<br>이성두 · 전진식 · 곽의영 | © 각 시 원문 저작권자</footer>
 <script>'use strict';const poem=`월촌역 7번 출구 스타벅스
 월요일의 남자와
