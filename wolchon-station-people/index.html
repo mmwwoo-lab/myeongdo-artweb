@@ -18,7 +18,7 @@ header,header *,nav,.hero,.hero *, .brand { -webkit-user-select:none;user-select
   background-color:#1c3337;
   background-image:
     linear-gradient(90deg,rgba(11,25,30,.84) 0%,rgba(11,26,29,.72) 43%,rgba(13,32,36,.46) 100%),
-    url('./assets/wolchon-mosaic-station.svg');
+    url('./assets/wolchon-stainedglass-subway.svg');
   background-position:center,center 54%;
   background-size:cover,cover;
   background-repeat:no-repeat;
@@ -37,7 +37,7 @@ header,header *,nav,.hero,.hero *, .brand { -webkit-user-select:none;user-select
 .hero p{color:#f6f1e6;text-shadow:0 1px 5px rgba(0,0,0,.82)}
 @media(max-width:800px){
  .hero{
-   background-image:linear-gradient(90deg,rgba(11,25,30,.89),rgba(11,26,29,.70)),url('./assets/wolchon-mosaic-station.svg');
+   background-image:linear-gradient(90deg,rgba(11,25,30,.89),rgba(11,26,29,.70)),url('./assets/wolchon-stainedglass-subway.svg');
    background-position:center,58% center;
    border-bottom-width:7px;
    margin-bottom:14px;
@@ -130,6 +130,14 @@ footer{background:#e7e2d7;color:#58675c;border-top:1px solid #d4cbbd;padding:26p
 /* 상단 한 줄 이용 안내: 하단 중복 안내 삭제 */
 .hero .hero-visitor-note{max-width:760px;margin:11px auto 0;font-size:12px;line-height:1.55;color:#f0e7d6;text-shadow:0 1px 4px rgba(0,0,0,.8)}
 @media(max-width:800px){.hero .hero-visitor-note{font-size:11px;line-height:1.5;margin-top:9px}}
+
+/* 빈칸 대표시: 중앙 세로 구분선 삭제, 그림 크기 50% 축소 */
+#featured .featured-poem blockquote{border-left:none!important;padding-left:0!important}
+#featured .heading .rule{display:none}
+#featured .featuregrid>.art{width:50%;max-width:540px;margin:0 auto 20px;border:0!important;box-shadow:none;background:transparent;border-radius:7px}
+#featured .featuregrid>.art img{border-radius:7px}
+#featured .featuregrid{border:0;background:#fffdf8;box-shadow:none}
+@media(max-width:800px){#featured .featuregrid>.art{width:50%;max-width:none}}
 </style></head><body><nav><div class="brand">明道齋 · 월촌역 사람들</div><div class="menu"><a href="#poets">세 시인</a><a href="#featured">월촌역의 시</a></div></nav><header class="hero"><div><div class="eyebrow">MYEONGDOJAE DIGITAL LITERARY MUSEUM</div><h1>월촌역 사람들</h1><p>세 시인의 작품과 해설을 읽고 음성 낭독을 감상하세요.</p><a class="btn" href="#poets">세 시인 만나기</a><a class="btn outline" href="#featured">대표 시 감상</a><p class="hero-visitor-note">낭독은 브라우저 음성을 사용하며 기기에 따라 음질이 다를 수 있습니다. · 시 원문 저작권은 각 시인에게 있습니다.</p></div></header><main>
 <section class="wrap museum-intro" id="poets" aria-labelledby="museum-poets-title">
 <div class="museum-panel poets-unified">
