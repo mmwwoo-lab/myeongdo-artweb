@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" role="img" aria-labelledby="title desc"><title id="title">월촌역 스테인드글라스 지하철 풍경</title><desc id="desc">한지빛 따뜻한 스테인드글라스 유리조각으로 표현한 지하철 승강장, 정차한 열차, 오가는 사람들</desc><defs>
+<linearGradient id="vault" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6e756b"/><stop offset=".38" stop-color="#d4ad72"/><stop offset=".72" stop-color="#a8a2b1"/><stop offset="1" stop-color="#e9bc86"/></linearGradient>
+<linearGradient id="train" x1="0" x2="1"><stop stop-color="#eee6d4"/><stop offset=".55" stop-color="#c0c2b6"/><stop offset="1" stop-color="#637280"/></linearGradient>
+<linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c1a484"/><stop offset="1" stop-color="#ead2aa"/></linearGradient>
+<pattern id="glass" width="68" height="54" patternUnits="userSpaceOnUse"><path d="M0 0 37 4 68 0 59 28 68 54 29 48 0 54 7 26Z M7 26 59 28 M37 4 29 48" stroke="#655046" stroke-width="2.5" fill="none" opacity=".56"/><path d="M1 1 37 4 7 26Z" fill="#f9e3b5" opacity=".27"/><path d="M37 4 68 1 59 28 7 26Z" fill="#829bb5" opacity=".22"/><path d="M7 26 59 28 29 48 1 54Z" fill="#b96d47" opacity=".22"/></pattern>
+<pattern id="windows" width="124" height="180" patternUnits="userSpaceOnUse"><path d="M15 8H105Q113 8 113 17V134H8V17Q8 8 15 8Z" fill="#577987" stroke="#534f4c" stroke-width="9"/><path d="M19 30H104 M65 16V128" stroke="#b8d8d2" stroke-width="5" opacity=".55"/><path d="M21 14 60 14 18 120Z" fill="#e9dabe" opacity=".24"/></pattern>
+</defs>
+<rect width="1600" height="600" fill="#e1d2bc"/>
+<path d="M0 0H1600V350Q1190 55 800 110 380 105 0 390Z" fill="url(#vault)"/>
+<path d="M0 0H1600V350Q1190 55 800 110 380 105 0 390Z" fill="url(#glass)"/>
+<path d="M0 410 805 218 1600 403V600H0Z" fill="url(#floor)"/>
+<path d="M0 410 805 218 1600 403V600H0Z" fill="url(#glass)" opacity=".85"/>
+<g fill="none" stroke="#594d48" stroke-width="15" opacity=".68"><path d="M0 40Q780-250 1600 75"/><path d="M0 160Q780-110 1600 135"/><path d="M0 278Q790 5 1600 230"/></g>
+<g fill="none" stroke="#f7dc9c" stroke-width="8" opacity=".7"><path d="M0 49Q780-241 1600 84"/><path d="M0 169Q780-101 1600 144"/></g>
+<path d="M925 205 1600 90V500L925 400Z" fill="url(#train)" stroke="#55504c" stroke-width="12"/>
+<path d="M950 225 1600 118V365L950 363Z" fill="url(#windows)" stroke="#655b55" stroke-width="9"/>
+<path d="M930 367 1600 374V420L930 394Z" fill="#b38b4e" stroke="#7a644d" stroke-width="8"/>
+<path d="M1390 126Q1500 104 1546 116Q1590 126 1590 175V410Q1530 443 1444 424Z" fill="#62778a" stroke="#4f514e" stroke-width="12"/>
+<path d="M1425 150Q1512 138 1557 159V314L1420 300Z" fill="#a2b9bb" stroke="#524f51" stroke-width="8"/>
+<path d="M1440 160 1530 286M1520 154 1445 293" stroke="#e7d7b4" stroke-width="12" opacity=".6"/>
+<circle cx="1451" cy="372" r="17" fill="#f6ce78"/><circle cx="1544" cy="372" r="17" fill="#f6ce78"/>
+<path d="M885 214 920 208V420L885 415Z" fill="#9d897a"/>
+<path d="M810 217V501M590 168V540M340 120V585" stroke="#6d5a50" stroke-width="18"/>
+<g transform="translate(92 98)"><rect x="0" y="0" width="435" height="186" rx="9" fill="#574b42"/><rect x="13" y="14" width="409" height="158" rx="2" fill="#f2dfb5"/><text x="216" y="92" text-anchor="middle" font-family="serif" font-size="66" font-weight="bold" fill="#49372d">월촌역</text><text x="216" y="134" text-anchor="middle" font-family="sans-serif" font-size="31" fill="#56463a">Wolchon Station</text></g>
+<g fill="#665247" stroke="#4a3d39" stroke-width="5">
+<circle cx="565" cy="338" r="22"/><path d="M541 368 526 461 550 467 563 410 580 469 601 460 586 368Z"/>
+<circle cx="650" cy="316" r="20"/><path d="M631 343 616 447 642 449 650 389 670 451 688 441 672 344Z" fill="#947158"/>
+<circle cx="760" cy="291" r="17"/><path d="M745 317 736 396 751 405 761 359 773 405 788 395 775 320Z" fill="#666e6c"/>
+<circle cx="841" cy="263" r="12"/><path d="M831 282 823 345 843 350 851 318 859 351 871 345 853 282Z" fill="#a77b55"/>
+</g>
+<path d="M0 595H1600" stroke="#f6e6c8" stroke-width="8"/>
+<rect width="1600" height="600" fill="url(#glass)" opacity=".35"/>
+</svg>
