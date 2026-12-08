@@ -96,13 +96,31 @@ footer{background:#e7e2d7;color:#58675c;border-top:1px solid #d4cbbd;padding:26p
  nav{justify-content:center;text-align:center}
  nav .menu{justify-content:center;flex-wrap:wrap}
 }
+
+/* 세 시인 한 칸 통합: 중복 안내·영문 표제 제거 */
+.museum-intro{padding-top:24px;padding-bottom:16px}
+.poets-unified{background:#fffdf8;border-color:#ded5c8;padding:26px 28px 30px}
+.poets-unified .heading{margin:0 auto 19px}
+.poets-unified .heading h2{margin:0 0 7px;color:#554332}
+.poets-unified .heading p{margin:0;color:#766858;line-height:1.55}
+.poets-unified .cards{gap:12px}
+.poets-unified .card{align-items:center;text-align:center;gap:8px;padding:19px 16px;background:#fcfaf5;border:1px solid #e2d9cc;box-shadow:none}
+.poets-unified .card:nth-child(2),.poets-unified .card:nth-child(3){background:#fcfaf5}
+.poets-unified .card h3{margin:0;font-size:24px;color:#51402f}
+.poets-unified .card p{margin:0;font-size:13px;line-height:1.6;color:#746454}
+.poets-unified .card .poem-count{font-size:14px;font-weight:700;color:#76583a}
+.poets-unified .card a{width:100%;margin-top:auto;background:#755a3e;color:#fffaf3;font-size:14px;padding:9px 12px}
+.poets-unified .card a:hover{background:#61482e}
+@media(max-width:800px){.poets-unified{padding:19px 15px}.poets-unified .cards{gap:9px}.poets-unified .card{padding:16px 13px}}
 </style></head><body><nav><div class="brand">明道齋 · 월촌역 사람들</div><div class="menu"><a href="#poets">세 시인</a><a href="#featured">월촌역의 시</a><a href="#guide">감상 안내</a></div></nav><header class="hero"><div><div class="eyebrow">MYEONGDOJAE DIGITAL LITERARY MUSEUM</div><h1>월촌역 사람들</h1><p>같은 공간에 모여 서로 다른 삶의 시간을 시로 남기는 세 시인. 시 원문과 문학평론, 낭독을 한 자리에서 만납니다.</p><a class="btn" href="#poets">세 시인 만나기</a><a class="btn outline" href="#featured">대표 시 감상</a></div></header><main>
-<section class="wrap museum-intro"><div class="museum-panel"><div class="heading"><div class="eyebrow">ABOUT THE LITERARY MUSEUM</div><h2>세 사람의 시, 하나의 문학관</h2><div class="rule"></div><p>이성두·전진식·곽의영 시인의 작품을 모아 전하는 명도재의 온라인 문학관입니다. 각각의 문학관에서 작품의 원문을 읽고 해설을 살피며, 음성 낭독을 감상할 수 있습니다.</p></div></div></section>
-<section class="wrap museum-poets" id="poets"><div class="heading"><div class="eyebrow">THREE POETS</div><h2>시인의 방으로 들어가다</h2><div class="rule"></div><p>한 편 한 편의 원문과 상세 해설은 시인별 문학관에서 감상할 수 있습니다.</p></div><div class="cards">
-<article class="card"><div class="index">01 · POETRY HALL · 등록 작품 12편</div><h3>이성두 시인</h3><p>기억과 가족, 삶의 흔적을 되돌아보는 서정의 시선</p><div class="works">『별꽃은 피고 지고』 · 「무경계」 외 작품 감상</div><a href="./lee-seongdu.html">이성두 문학관 입장 →</a></article>
-<article class="card"><div class="index">02 · POETRY HALL · 등록 작품 23편</div><h3>전진식 시인</h3><p>계절과 일상의 사물 속에서 마음의 결을 발견하는 언어</p><div class="works">「가을 타기」 · 「뿌리」 외 작품 감상</div><a href="./jeon-jinsik.html">전진식 문학관 입장 →</a></article>
-<article class="card"><div class="index">03 · POETRY HALL · 등록 작품 13편</div><h3>곽의영 시인</h3><p>가족의 사랑과 그리움, 견딤의 시간을 노래하는 서정</p><div class="works">「하나뿐인 예쁜 딸아」 · 「막걸리를 마시며」 등</div><a href="./gwak-uiyeong.html">곽의영 문학관 입장 →</a></article>
-</div></section>
+<section class="wrap museum-intro" id="poets" aria-labelledby="museum-poets-title">
+<div class="museum-panel poets-unified">
+<div class="heading"><h2 id="museum-poets-title">세 사람의 시, 하나의 문학관</h2><p>이성두 · 전진식 · 곽의영 시인의 작품과 해설, 낭독을 만나보세요.</p></div>
+<div class="cards">
+<article class="card"><h3>이성두 시인</h3><p class="poem-count">시 12편</p><p>삶과 가족의 기억을 담은 서정시</p><a href="./lee-seongdu.html">문학관 입장 →</a></article>
+<article class="card"><h3>전진식 시인</h3><p class="poem-count">시 23편</p><p>계절과 일상에서 길어 올린 시</p><a href="./jeon-jinsik.html">문학관 입장 →</a></article>
+<article class="card"><h3>곽의영 시인</h3><p class="poem-count">시 13편</p><p>가족과 세월을 노래하는 따뜻한 시</p><a href="./gwak-uiyeong.html">문학관 입장 →</a></article>
+</div></div></section>
 <section class="feature" id="featured"><div class="wrap"><div class="museum-panel"><div class="heading"><div class="eyebrow">A POEM AT WOLCHON STATION</div><h2>월촌역 카페의 빈칸</h2><div class="rule"></div><p>이성두 시인 「빈칸」 · 월촌역이라는 장소와 사람의 만남을 잇는 시</p></div><div class="featuregrid"><div class="art" role="img" aria-label="지하철역과 지하철, 오가는 사람들이 화려한 모자이크와 스테인드글라스 색채로 표현된 시화"><img src="./assets/wolchon-mosaic-station.svg" alt="모자이크 빛으로 표현한 월촌역의 사람들, 지하철 승강장과 열차" loading="eager" decoding="async" onerror="this.onerror=null;this.src='./assets/wolchon-mosaic-station.svg'" /></div><div><blockquote>월촌역 7번 출구 스타벅스
 월요일의 남자와
 차 한 잔 비우고
