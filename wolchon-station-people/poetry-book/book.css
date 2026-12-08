@@ -1,0 +1,522 @@
+:root{--ink:#263c3b;--muted:#7d8175;--paper:#faf7ee;--accent:#9b704b}*{box-sizing:border-box}body{margin:0;background:#303236;color:var(--ink);font-family:Arial,'Malgun Gothic',sans-serif}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer;color:inherit}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}header{height:90px;margin:0 5%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #c9cbbf}.brand{text-decoration:none;color:inherit;font-family:serif;font-size:25px;letter-spacing:3px}.brand span{font:12px Arial,sans-serif;letter-spacing:1px;margin-left:16px}.edition{font-size:10px;letter-spacing:3px;color:var(--muted)}header button{border:0;background:none;font-size:13px}header button span{margin-left:16px}main{max-width:1200px;margin:32px auto 0;padding:0 30px}.above{display:flex;justify-content:space-between;font-size:11px;letter-spacing:2px;margin-bottom:18px;color:#73786d}.book{position:relative;display:grid;grid-template-columns:1fr 1fr;perspective:2200px;filter:none;border-radius:3px;min-height:680px}.page{position:relative;background:var(--paper);padding:48px 54px 65px;min-width:0;height:720px;overflow:auto;scrollbar-width:thin}.left{border-radius:3px 0 0 3px;background:linear-gradient(90deg,var(--paper) 95%,#e0dcd1)}.right{border-radius:0 3px 3px 0;background:linear-gradient(90deg,#e6e1d6,var(--paper) 6%)}.page:after{content:attr(data-number);position:absolute;bottom:23px;left:50%;font:11px Georgia;color:#8e8b7e}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--accent);line-height:1.8}.song h1{font-family:'Batang','Noto Serif CJK KR',serif;font-weight:400;font-size:36px;line-height:1.5;letter-spacing:-1px;margin:25px 0 12px}.song .lead{font-family:serif;font-size:16px;color:#637065;line-height:1.9}.song video{width:100%;aspect-ratio:1.775;background:#192d2e;display:block;margin:28px 0 15px;border:1px solid #e2ddcf}.caption{font-size:11px;color:#808476;line-height:1.9}.song hr{border:0;border-top:1px solid #d9d5c7;margin:25px 0}.song .intro{font-size:13px;line-height:2;color:#687367}.cover{height:100%;border:1px solid #c7c6b7;padding:38px 25px;position:relative;text-align:center;background:linear-gradient(#f3f3e980,#e2e5dbb0),url('media/cover-landscape.webp') center/cover}.cover .vertical{writing-mode:vertical-rl;letter-spacing:8px;font-family:'Batang',serif;font-size:42px;line-height:1.8;margin:38px auto 30px;max-height:370px}.cover .author{font-size:12px;letter-spacing:4px}.cover .imprint{position:absolute;bottom:28px;left:0;right:0;font-size:10px;letter-spacing:4px}.poem-header{display:flex;justify-content:space-between;border-bottom:1px solid #dedbcf;padding-bottom:13px;margin-bottom:32px;font-size:10px;color:#8a8e80;letter-spacing:2px}.poem h2{font-family:'Batang','Noto Serif CJK KR',serif;font-size:26px;font-weight:400;line-height:1.6;margin:0 0 24px;word-break:keep-all}.verse{white-space:pre-wrap;font-family:'Batang','Noto Serif CJK KR',serif;font-size:15px;line-height:1.95;word-break:keep-all;overflow-wrap:anywhere;margin:0}.continuation{font-size:11px;color:#989889;margin-left:10px}.colophon h2{font:30px/1.6 'Batang',serif;margin:60px 0 30px}.colophon p{font-size:14px;line-height:2.2}.reader{display:flex;align-items:center;justify-content:center;gap:35px;margin:27px auto 0}.reader button{border:1px solid #bec2b4;background:transparent;border-radius:30px;padding:10px 20px;font-size:12px}.reader button:disabled{opacity:.3;cursor:default}.reader>div{text-align:center;width:190px;font-size:11px;color:#7e8276}.track{height:2px;background:#d2d5c9;margin-top:9px}.track i{display:block;height:2px;background:#7e8e79;transition:width .5s}.hint{text-align:center;font-size:10px;color:#878c7e;letter-spacing:1px;margin-top:20px}footer{display:flex;justify-content:space-between;margin:35px 5% 0;padding:23px 0;border-top:1px solid #c9cbbf;color:#84897b;font-size:10px;letter-spacing:1px}.turn{display:none;position:absolute;left:50%;top:0;width:50%;height:100%;transform-origin:left center;pointer-events:none;transform-style:preserve-3d;z-index:5}.turn.active{display:block;animation:forward .85s ease-in-out forwards}.turn.back{left:0;transform-origin:right center;animation:backward .85s ease-in-out forwards}.turn .page{height:100%;width:100%;background:linear-gradient(90deg,#e4dfd2,var(--paper) 12%);overflow:hidden}@keyframes forward{to{transform:rotateY(-180deg)}}@keyframes backward{to{transform:rotateY(180deg)}}aside{position:fixed;z-index:10;right:0;top:0;bottom:0;width:min(460px,100%);background:#faf7ee;box-shadow:-10px 0 80px #13251c33;padding:30px;overflow:auto}.toc-head{display:flex;justify-content:space-between;align-items:center;font-size:10px;letter-spacing:3px;color:var(--accent)}.toc-head button{border:0;background:none;padding:10px}aside h2{font:24px 'Batang',serif;margin:30px 0}#toc-list button{display:flex;width:100%;justify-content:space-between;gap:15px;text-align:left;background:none;border:0;border-bottom:1px solid #e3dfd3;padding:14px 0;font-size:13px}#toc-list h3{margin-top:30px;font-size:12px;color:var(--accent);font-weight:400}#toc-list button span{color:#96998c;font-size:11px}@media(min-width:1450px){main{margin-top:45px}}@media(max-width:800px){header{height:70px}.edition,.above span:last-child{display:none}.brand{font-size:21px}.brand span{font-size:10px}main{padding:0 14px;margin-top:20px}.book{display:block;min-height:700px}.page{height:740px;padding:35px 30px 60px}.left,.right{background:var(--paper);border-radius:3px}.page.mobile-hidden{display:none}.turn{left:0;width:100%}.turn.back{left:0}.song h1{font-size:33px}.cover .vertical{margin-top:60px}.reader{gap:20px}.reader button{padding:10px 15px}.reader>div{width:130px}footer{line-height:1.8}footer span:last-child{display:none}.verse{font-size:15px}.above{font-size:10px}}@media(prefers-reduced-motion:reduce){.turn.active{animation-duration:.01ms}.track i{transition:none}}@media print{header,.above,.reader,.hint,footer,aside,.turn{display:none!important}body{background:white}main{padding:0;margin:0}.book{display:block;filter:none}.page,.page.mobile-hidden{display:block!important;height:auto;min-height:90vh;break-after:page;overflow:visible;background:white}.page:after{display:none}}
+/* Keep the opening note above the folio on a standard desktop spread. */
+.song h1{margin:20px 0 10px}.song video{margin:20px 0 12px}.song hr{margin:18px 0}.song .intro{font-size:12px;line-height:1.8;margin-bottom:0}.song .lead{margin:10px 0}
+.cover .imprint{letter-spacing:2px}.section-opener h2,.book-contents h2{font:400 30px/1.6 'Batang','Noto Serif CJK KR',serif;margin:23px 0 10px;word-break:keep-all}.section-subtitle{font:15px/1.9 'Batang',serif;color:#637065}.section-note{font-size:12px;line-height:1.9;color:#788173;border-bottom:1px solid #dedbcf;padding-bottom:17px;margin:16px 0}.chapter-list button,.part-link button{display:flex;align-items:baseline;justify-content:space-between;gap:15px;width:100%;text-align:left;border:0;border-bottom:1px solid #e4dfd3;background:none;padding:8px 0;font:14px/1.5 'Batang',serif}.chapter-list button span,.part-link button span{font:11px Georgia;color:#92947f;flex-shrink:0}.chapter-list button:hover,.part-link button:hover{color:#9b704b}.part-link{margin:25px 0}.part-link button{font-size:19px;padding-bottom:10px}.part-link p{font-size:11px;color:#7d8175;line-height:1.9}.book-contents>.caption{margin-top:30px}.editorial h2{margin-top:35px}.editorial p{font-size:14px}.editorial .caption{font-size:11px}#toc-list h3 button{color:#9b704b;font-size:14px}#toc-list h3{margin-top:25px;margin-bottom:0}@media(max-width:800px){.chapter-list button{font-size:13px}.section-opener h2{font-size:28px}}
+.section-opener h2{margin:18px 0 8px}.section-opener .section-note{margin:10px 0;padding-bottom:12px;font-size:11px}.section-opener .section-subtitle{margin:8px 0}.chapter-list button{padding:5px 0;font-size:13px}
+
+/* Keep the original typesetting, with both dimensions reduced by exactly 10%. */
+.book-frame{width:90%;height:648px;margin:0 auto;box-shadow:0 22px 45px #0006;border-radius:3px}
+.book{width:111.111111%;min-height:0;height:720px;transform:scale(.9);transform-origin:top left;isolation:isolate}
+.page{background-color:var(--paper)}
+#left,#right{cursor:pointer}
+.page button,.page a,.page video{cursor:auto}.page button,.page a{cursor:pointer}
+.sheet-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--paper);box-shadow:0 0 1px #b6ae9c,8px 0 25px #0003;overflow:hidden}
+.sheet-front{transform:rotateY(0deg) translateZ(.2px)}
+.sheet-back{transform:rotateY(180deg) translateZ(.2px)}
+header{color:#f0f0e9;border-color:#53565a}.edition{color:#bdc1bb}.above{color:#c3c7c2}
+.reader{color:#f0f0e9}.reader button{border-color:#858b89;background:#3d4043}.reader>div{color:#d8dbd4}.track{background:#666c68}.track i{background:#c8d6bc}.hint,footer{color:#c3c7c2}footer{border-color:#53565a}
+@media(max-width:800px){.book-frame{height:666px}.book{height:740px}.turn{width:100%;left:0}}
+@media print{.book-frame{width:100%;height:auto;box-shadow:none}.book{width:100%;height:auto;transform:none}header,footer{color:var(--ink)}}
+
+.header-actions{display:flex;align-items:center;gap:22px}.sound-toggle{color:#e5e8df;font-size:12px;border:1px solid #747b76;border-radius:20px;padding:7px 12px}.sound-toggle[aria-pressed="false"]{color:#b8bdb7}@media(max-width:800px){.header-actions{gap:12px}.sound-toggle{font-size:10px;padding:6px 8px}header .brand span{display:none}}@media print{.header-actions{display:none}}
+
+/* Editorial watercolor cameos: separate from the verse, carried with the paper. */
+.poem-heading{display:grid;grid-template-columns:minmax(0,1fr) 132px;align-items:center;gap:14px;margin:0 0 22px;min-height:132px}
+.poem-heading h2{margin:0;position:relative;padding-bottom:15px}
+.poem-heading .continuation{position:absolute;bottom:0;left:0;margin:0;line-height:1;font:10px Arial,sans-serif}
+.poem-art{display:block;width:132px;height:132px;margin:0;background-image:url('media/poetry-watercolors.png');background-size:500% 400%;background-position:var(--art-x) var(--art-y);background-repeat:no-repeat;border-radius:3px;mix-blend-mode:multiply}
+.measure-page{position:fixed!important;top:0;left:-20000px;visibility:hidden;pointer-events:none;overflow:hidden}
+@media(max-width:800px){.poem-heading{grid-template-columns:minmax(0,1fr) 106px;gap:10px;min-height:106px}.poem-art{width:106px;height:106px}.poem-heading h2{font-size:23px}}
+@media print{.poem-art{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+.poem-art{mask-image:radial-gradient(ellipse at center,#000 55%,#000d 65%,transparent 76%);-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,#000d 65%,transparent 76%)}
+
+@font-face{font-family:'Myeongdo Brush';src:url('media/fonts/NanumBrushScript-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+/* Hardcover boards have their own cloth, raised rims and layered board edges. */
+.page.cover-page{padding:12px;background:#e3d5b8;border:1px solid #b8a37e;box-shadow:inset 5px 0 9px #51402244,inset -2px 0 3px #fff9;overflow:hidden}
+.page.cover-page:after{display:none}
+.page.cover-page:before{content:'';position:absolute;inset:4px;z-index:2;pointer-events:none;border:1px solid #c8b48a;box-shadow:inset 0 0 0 2px #fff3,0 0 0 2px #8f7e5b44}
+.cover.hardcover-front{height:100%;padding:0;border:1px solid #d0bc91;background:#f4eddf;overflow:hidden;box-shadow:3px 3px 0 #b29c73,5px 5px 0 #e8d9b9,inset 0 0 10px #8e784333}
+.cover-art{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:fill}
+.cover-type{position:absolute;z-index:1;left:5%;right:5%;top:6%;text-align:center}
+.cover-type .eyebrow{font-size:10px;letter-spacing:3px;color:#645d4c}
+.cover .calligraphy{font:400 42px/1.4 'Myeongdo Brush','Batang',serif;letter-spacing:0;color:#20343c;margin:16px 0 4px;word-break:keep-all;text-shadow:0 1px #fff8}
+.cover-subtitle{font:11px/1.7 'Batang',serif;letter-spacing:2px;color:#776952;margin:0}
+.cover.hardcover-front .author{position:absolute;top:84%;left:0;right:0;letter-spacing:4px;font-size:12px;color:#4b544f}
+.cover.hardcover-front .imprint{bottom:5%;font-size:10px;letter-spacing:2px;color:#776b54}
+.page.back-cover-page{background:#1d343f;border-color:#102630;box-shadow:inset 6px 0 8px #0006,inset -2px 0 3px #83939255}
+.page.back-cover-page:before{border-color:#77918d66;box-shadow:inset 0 0 0 2px #ffffff0a,0 0 0 2px #0b202980}
+.back-cover{position:relative;height:100%;text-align:center;color:#d9d3bc;border:1px solid #ac9b6e80;background-color:#233d48;background-image:repeating-linear-gradient(0deg,#fff2 0,#fff0 1px,#0001 2px,#0000 3px),repeating-linear-gradient(90deg,#fff1 0,#fff0 1px,#0002 2px,#0000 4px);box-shadow:3px 3px 0 #142a32,5px 5px 0 #526360;overflow:hidden}
+.back-cover-mark{font:24px/1.5 'Batang',serif;letter-spacing:7px;margin-top:60px;color:#d0c29b}
+.back-cover-quote{font:15px/2.4 'Batang',serif;margin:65px 25px 42px;letter-spacing:2px;color:#e0dfd3}
+.back-cover-title{font:36px/1.6 'Myeongdo Brush','Batang',serif;color:#dacfaf}
+.back-cover-author{font-size:11px;letter-spacing:3px;color:#b5c3be;margin-top:16px}
+.back-cover-imprint{position:absolute;bottom:38px;left:0;right:0;font-size:10px;letter-spacing:3px;color:#a5b5ad}
+.cover-sheet{box-shadow:0 0 0 3px #9d8960,0 0 0 5px #cdbb96,10px 3px 28px #0005}
+@media(max-width:800px){.page.cover-page{padding:10px}.cover .calligraphy{font-size:34px;margin:18px 0 8px}.cover-type{top:6%}.cover-type .eyebrow{font-size:9px;letter-spacing:1.5px}.cover-subtitle{font-size:10px;letter-spacing:1px}.cover.hardcover-front .imprint{font-size:9px;letter-spacing:1px}.back-cover-quote{font-size:13px;margin-top:65px}.back-cover-mark{margin-top:55px}}
+@media print{.cover-page,.cover,.back-cover{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+/* Gold-foil brush lettering with a fine dark keyline for clear contours. */
+.cover .gold-foil,.back-cover .gold-foil{color:#d5a53e;background:linear-gradient(163deg,#94621d 0%,#e8bc59 18%,#fff0aa 32%,#b38129 44%,#edc765 55%,#fff1b0 66%,#ba8730 79%,#e3b451 91%,#8d601e 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;-webkit-text-stroke:.7px #211c13;paint-order:stroke fill;text-shadow:none;filter:drop-shadow(0 1px 0 #fff8) drop-shadow(0 1px 1px #3e2a1533)}
+.cover.hardcover-front .imprint{font-size:13px;letter-spacing:3px;color:#423c2f;text-align:center;left:0;right:0}
+.back-cover-imprint{font-size:13px;letter-spacing:3px;color:#e3d7b3;text-align:center}
+@media(max-width:800px){.cover .gold-foil,.back-cover .gold-foil{-webkit-text-stroke:.6px #211c13}.cover.hardcover-front .imprint,.back-cover-imprint{font-size:11px;letter-spacing:2px}}
+
+/* Brighter stock; illustrations belong only to a poem's opening title page. */
+:root{--paper:#fffef9}
+.left{background:linear-gradient(90deg,var(--paper) 96%,#f0ede5)}.right{background:linear-gradient(90deg,#f1eee7,var(--paper) 5%)}.turn .page{background:linear-gradient(90deg,#f0ece3,var(--paper) 8%)}
+.poem-heading h2{font-family:'Myeongdo Brush','Batang',serif;font-size:32px;line-height:1.45;font-weight:400;letter-spacing:0;color:#273c3c}
+.recital{margin-top:16px;padding-top:9px;border-top:1px solid #e2e4d8;cursor:auto}
+.recital-label{display:flex;justify-content:space-between;gap:10px;font-size:10px;color:#5e746a;line-height:1.6}
+.recital-label a{color:#647665;text-decoration:underline;text-underline-offset:3px}
+.recital audio{display:block;width:100%;height:32px;margin:5px 0 3px;cursor:auto}
+.recital small{display:block;font-size:9px;line-height:1.5;color:#818b7b}
+@media(max-width:800px){.poem-heading h2{font-size:29px}.recital-label{font-size:10px}}
+@media print{.recital{display:none}}
+
+/* One poem on one page where possible, never more than two; read down each column. */
+.poem-header{margin-bottom:18px;padding-bottom:10px;letter-spacing:1px}
+.poem-heading{grid-template-columns:minmax(0,1fr) 104px;min-height:104px;margin-bottom:18px}
+.poem-art{width:104px;height:104px}
+.verse-columns{column-count:2;column-gap:24px;column-rule:1px solid #e2e6db;column-fill:auto;height:var(--verse-height);font-size:var(--verse-size,14.5px);line-height:1.8;overflow-wrap:anywhere;word-break:normal}
+@media(max-width:800px){.poem-heading{grid-template-columns:minmax(0,1fr) 88px;min-height:88px;gap:10px}.poem-art{width:88px;height:88px}.verse-columns{column-gap:16px}.poem-header{font-size:9px;letter-spacing:0}}
+@media print{.verse-columns{height:auto;column-fill:balance}}
+
+/* White reading background requested for the digital poetry book. */
+body{background:#fff!important}
+.page,.left,.right,.turn .page{background:#fff!important}
+.book-frame{background:#fff}
+
+/* Consistent white background across desktop, mobile, cover-adjacent and page-turn states. */
+html,body,main,.book-frame,.book,.reader,.above,footer{background-color:#ffffff!important}
+body{background:#ffffff!important;color:#263c3b}
+.page:not(.cover-page):not(.back-cover-page),.left:not(.cover-page),.right:not(.cover-page),.turn .page:not(.cover-page):not(.back-cover-page){background:#ffffff!important}
+
+/* Page 69: center the closing text on the printed page without changing other pages. */
+.page[data-number="69"]{display:flex;flex-direction:column;justify-content:center;align-items:center}
+.page[data-number="69"]>section{width:100%;max-width:440px;text-align:center;margin:auto 0}
+.page[data-number="69"] .colophon h2{margin:22px 0 24px}
+@media(max-width:800px){.page[data-number="69"]>section{max-width:100%}}
+
+/* 2026-10-30: matching deep forest-green hardcover boards */
+.page.cover-page,.page.back-cover-page{
+ background:#173b32!important;border-color:#0c2b24!important;
+ box-shadow:inset 5px 0 12px #071d1888,inset -2px 0 4px #b9cda544!important;
+}
+.page.cover-page:before,.page.back-cover-page:before{
+ border-color:#a6b99a88!important;box-shadow:inset 0 0 0 2px #f8eedc18,0 0 0 2px #071d1866!important;
+}
+.cover.hardcover-front,.back-cover{
+ background-color:#173b32!important;
+ border-color:#9bae91aa!important;
+ box-shadow:3px 3px 0 #0b2a22,5px 5px 0 #426756!important;
+}
+.cover.hardcover-front:after{
+ content:"";position:absolute;inset:0;background:linear-gradient(180deg,#123a3199 0%,#123a3155 40%,#123a31aa 100%);pointer-events:none;
+}
+.cover.hardcover-front .cover-type,.cover.hardcover-front .author,.cover.hardcover-front .imprint{z-index:2}
+.cover .calligraphy,.cover .gold-foil,.back-cover .gold-foil{
+ color:#e6d4a2!important;-webkit-text-fill-color:#e6d4a2!important;-webkit-text-stroke:.4px #10251e!important;
+ background:none!important;filter:none!important;text-shadow:0 1px 3px #081f1b!important;
+}
+.cover-type .eyebrow,.cover-subtitle,.cover.hardcover-front .author,.cover.hardcover-front .imprint,
+.back-cover-mark,.back-cover-quote,.back-cover-author,.back-cover-imprint{
+ color:#eee5cc!important;text-shadow:0 1px 2px #071c17aa;
+}
+.back-cover-title{color:#e6d4a2!important}
+
+/* First-page cover: visibly match the deep forest-green back cover. */
+.page.cover-page:has(.hardcover-front){background:#173b32!important}
+.cover.hardcover-front{background:#173b32!important}
+.cover.hardcover-front .cover-art{
+ opacity:.25!important;
+ mix-blend-mode:luminosity!important;
+ filter:grayscale(1) contrast(.8)!important;
+}
+.cover.hardcover-front:after{background:linear-gradient(180deg,#173b3266,#173b3255 42%,#173b3288)!important}
+.cover.hardcover-front .cover-type,
+.cover.hardcover-front .author,
+.cover.hardcover-front .imprint{position:absolute;z-index:3}
+
+/* Typographic front cover, no illustration or photographic layer. */
+.cover.hardcover-front.editorial-cover{
+ display:block!important;position:relative!important;width:100%;height:100%;
+ padding:0!important;margin:0;background:#173B32!important;
+ background-image:none!important;border:1px solid #8ba392!important;
+ overflow:hidden;box-shadow:inset 0 0 24px #081e1933!important;
+}
+.cover.hardcover-front.editorial-cover::after{content:none!important;display:none!important}
+.editorial-cover .editorial-cover-frame{
+ position:relative;display:flex;flex-direction:column;justify-content:space-between;
+ width:calc(100% - 38px);height:calc(100% - 38px);margin:19px;padding:36px 29px 35px;
+ border:1px solid #d9c69377;box-shadow:inset 0 0 0 1px #e9d9af20;
+ text-align:center;color:#efe6d0;
+}
+.editorial-cover-kicker{
+ margin:0!important;font:500 11px/1.65 'Batang',serif;letter-spacing:.24em;color:#e3d6b3!important;
+}
+.editorial-cover-main{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;gap:0;transform:translateY(-3%)}
+.editorial-cover-rule{width:48px;height:1px;background:#d5be83;margin-bottom:34px}
+.editorial-cover .editorial-cover-title{
+ margin:0!important;font:400 clamp(39px,4vw,57px)/1.35 'Myeongdo Brush','Batang',serif!important;
+ color:#f1ddb1!important;letter-spacing:-.045em!important;text-align:center;word-break:keep-all;
+ background:none!important;-webkit-text-fill-color:#f1ddb1!important;-webkit-text-stroke:0!important;
+ text-shadow:0 2px 8px #081b1766!important;
+}
+.editorial-cover-subtitle{
+ margin:25px 0 0!important;font:400 12px/1.8 'Batang',serif!important;
+ letter-spacing:.14em!important;color:#eee5ce!important;
+}
+.editorial-cover-footer{
+ display:flex;flex-direction:column;align-items:center;gap:10px;
+ color:#e6dbc1!important;font:400 12px/1.5 'Batang',serif!important;letter-spacing:.15em;
+}
+.editorial-cover-footer span:last-child{font-size:10px;opacity:.8}
+@media(max-width:800px){
+ .editorial-cover .editorial-cover-frame{width:calc(100% - 24px);height:calc(100% - 24px);margin:12px;padding:33px 15px 28px}
+ .editorial-cover .editorial-cover-title{font-size:clamp(37px,9vw,49px)!important}
+ .editorial-cover-subtitle{font-size:11px!important;letter-spacing:.08em!important}
+ .editorial-cover-rule{margin-bottom:28px}
+}
+
+/* Bold hand-brushed calligraphy for the front-cover title. */
+.editorial-cover .editorial-cover-title{
+ font-family:'Myeongdo Brush','Nanum Brush Script','Batang',serif!important;
+ font-size:clamp(45px,4.8vw,65px)!important;
+ font-weight:700!important;
+ line-height:1.26!important;
+ letter-spacing:-.055em!important;
+ color:#f1ddb1!important;
+ -webkit-text-fill-color:#f1ddb1!important;
+ -webkit-text-stroke:1.25px #f1ddb1!important;
+ paint-order:stroke fill;
+ text-shadow:1px 2px 1px #0b251f,0 4px 9px #071a1666!important;
+}
+@media(max-width:800px){
+ .editorial-cover .editorial-cover-title{
+  font-size:clamp(41px,10vw,56px)!important;
+  -webkit-text-stroke:1.05px #f1ddb1!important;
+ }
+}
+
+/* Editorial finishing pass — restrained linen cloth and refined book gutter. */
+:root{--book-cover:#173b32;--book-foil:#eddbac;--book-rule:#d8dde0}
+.cover.hardcover-front.editorial-cover,
+.back-cover{
+ background-color:var(--book-cover)!important;
+ background-image:
+  repeating-linear-gradient(90deg,rgba(255,255,255,.042) 0 1px,transparent 1px 7px),
+  repeating-linear-gradient(0deg,rgba(235,231,207,.020) 0 1px,transparent 1px 5px),
+  linear-gradient(125deg,rgba(255,255,255,.035),transparent 46%,rgba(0,0,0,.09))!important;
+ background-blend-mode:normal!important;
+}
+.cover.hardcover-front.editorial-cover{
+ border:1px solid #83998b!important;
+ box-shadow:inset 0 0 0 1px #d8c69022,inset 12px 0 17px #081d172e,3px 3px 0 #0d2922,5px 5px 0 #476357!important;
+}
+.editorial-cover .editorial-cover-frame{
+ border-color:#e4d5a780!important;
+ box-shadow:inset 0 0 0 1px #e4d5a71a!important;
+}
+.editorial-cover .editorial-cover-title{
+ color:var(--book-foil)!important;-webkit-text-fill-color:var(--book-foil)!important;
+ -webkit-text-stroke:1px var(--book-foil)!important;
+ max-width:100%;text-wrap:balance;
+}
+.editorial-cover-kicker,.editorial-cover-subtitle,.editorial-cover-footer{position:relative;z-index:1}
+.page.back-cover-page{background:var(--book-cover)!important;border:1px solid #83998b!important}
+.back-cover{
+ border:1px solid #cfbc8a85!important;
+ box-shadow:inset 0 0 0 1px #e4d5a71e,inset 9px 0 19px #061d1738,3px 3px 0 #0d2922,5px 5px 0 #476357!important;
+}
+.back-cover-mark{color:var(--book-foil)!important;letter-spacing:.19em}
+.back-cover-title{color:var(--book-foil)!important;-webkit-text-fill-color:var(--book-foil)!important}
+.back-cover-quote{color:#f1ead8!important;line-height:2.25!important}
+.back-cover-author,.back-cover-imprint{color:#e7dbc2!important}
+/* A subtle neutral-gray center binding; no visual line on single-page mobile view. */
+@media(min-width:801px){
+ .book{isolation:isolate}
+ .book::before{
+  content:"";position:absolute;z-index:4;pointer-events:none;
+  left:calc(50% - 1px);top:0;bottom:0;width:2px;
+  background:linear-gradient(90deg,#b9bfc2 0%,#d9ddde 48%,#afb5b8 100%);
+  box-shadow:-5px 0 10px #313b4218,5px 0 10px #313b4218;
+ }
+ .book>.page.left:not(.cover-page){box-shadow:inset -7px 0 12px #3038400d}
+ .book>.page.right:not(.cover-page){box-shadow:inset 7px 0 12px #3038400d}
+}
+@media(max-width:800px){
+ .book::before{content:none!important}
+ .editorial-cover .editorial-cover-frame{padding-inline:16px}
+}
+@media(prefers-reduced-motion:reduce){.turn.active,.turn.back{animation-duration:.01ms!important}}
+
+/* Book-like paper curvature and dimensional center gutter — desktop spreads only. */
+@media(min-width:801px){
+ .book-frame{filter:drop-shadow(0 16px 22px rgba(25,35,35,.12))}
+ .book>.page.left:not(.cover-page){
+  background:linear-gradient(90deg,#ffffff 0%,#ffffff 82%,#f7f7f5 93%,#e9e9e7 99%,#d9dbdc 100%)!important;
+  box-shadow:inset -12px 0 17px -12px rgba(43,49,51,.25),0 2px 3px rgba(34,44,46,.09);
+ }
+ .book>.page.right:not(.cover-page){
+  background:linear-gradient(90deg,#dadcdd 0%,#e8e9e8 1%,#f7f7f5 8%,#ffffff 19%,#ffffff 100%)!important;
+  box-shadow:inset 12px 0 17px -12px rgba(43,49,51,.25),0 2px 3px rgba(34,44,46,.09);
+ }
+ .book::before{
+  left:calc(50% - 2px)!important;width:4px!important;
+  background:linear-gradient(90deg,#9fa5a8 0%,#d0d3d4 27%,#eef0f0 50%,#c0c5c7 77%,#9da3a6 100%)!important;
+  box-shadow:-6px 0 12px rgba(38,46,49,.12),6px 0 12px rgba(38,46,49,.12)!important;
+ }
+}
+@media(max-width:800px){
+ .book>.page:not(.cover-page){box-shadow:0 8px 19px rgba(26,39,37,.11)}
+}
+
+/* Publisher editorial corrections: opening pages 2–4. */
+.song{max-width:440px;margin:0 auto}
+.song h1{font-size:27px!important;line-height:1.38!important;letter-spacing:-.035em!important;margin:14px 0 9px!important;font-weight:400!important}
+.song .lead{font-size:13px!important;line-height:1.75!important;margin:0 0 14px}
+.song video{margin:15px 0 9px!important;max-height:235px;object-fit:contain}
+.song .caption{font-size:10px;line-height:1.65}
+.song hr{margin:15px 0!important}
+.song .intro{font-size:12px;line-height:1.8;margin:9px 0}
+.colophon.editorial{max-width:440px;margin:0 auto}
+.colophon.editorial h2{font-size:25px!important;line-height:1.5!important;letter-spacing:-.035em;margin:20px 0 20px!important}
+.colophon.editorial p{font-size:12.5px!important;line-height:1.88!important;margin:0 0 15px;word-break:keep-all}
+.colophon.editorial .caption{border-top:1px solid #e5e6e1;padding-top:12px;font-size:10px!important;line-height:1.75!important;color:#6f7973}
+.book-contents{max-width:440px;margin:0 auto}
+.book-contents h2{font-size:25px!important;line-height:1.4!important;margin:12px 0 7px!important}
+.book-contents>.section-subtitle{font-size:12px!important;line-height:1.65!important;margin:0 0 15px;color:#69746d}
+.book-contents .part-link{margin:0!important;padding:8px 0 9px;border-bottom:1px solid #e2e4de}
+.book-contents .part-link:first-of-type{border-top:1px solid #e2e4de}
+.book-contents .part-link button{font-size:15px!important;line-height:1.5!important;padding:0!important;border:0!important;gap:9px;align-items:start}
+.book-contents .part-link button span{font-size:10px;line-height:1.7}
+.book-contents .part-link p{font-size:10.5px;line-height:1.5;margin:4px 0 0;word-break:keep-all}
+.book-contents>.caption{margin:17px 0 0!important;padding-top:9px;border-top:1px solid #e2e4de;font-size:10px;line-height:1.7}
+@media(max-width:800px){
+ .song h1{font-size:25px!important}
+ .colophon.editorial h2{font-size:24px!important}
+ .book-contents h2{font-size:24px!important}
+ .book-contents .part-link{padding:7px 0}
+}
+
+/* Consistent lower-page framed landscapes on opening spreads. */
+.song,.colophon.editorial{position:relative;min-height:100%;display:flex;flex-direction:column}
+.song .opening-art,.colophon.editorial .opening-art{
+ margin:auto 0 0!important;padding:5px;background:#fff;
+ border:1px solid #ccd0c8;box-shadow:0 3px 9px rgba(34,43,39,.10);
+ width:100%;aspect-ratio:16 / 9;flex:0 0 auto;overflow:hidden;
+}
+.opening-art img{display:block;width:100%;height:100%;object-fit:cover}
+.song h1{font-size:25px!important;margin:10px 0 6px!important}
+.song .lead{margin-bottom:8px!important}
+.song video{max-height:175px!important;margin:9px 0 5px!important}
+.song .caption{font-size:9px!important;line-height:1.45!important}
+.song hr{margin:9px 0!important}
+.song .intro{font-size:11px!important;line-height:1.55!important;margin:5px 0 11px!important}
+.colophon.editorial h2{font-size:24px!important;margin:14px 0 16px!important}
+.colophon.editorial p{font-size:12px!important;line-height:1.7!important;margin-bottom:11px!important}
+.colophon.editorial .caption{font-size:9.5px!important;line-height:1.55!important;padding-top:8px!important}
+@media(max-width:800px){
+ .song video{max-height:150px!important}
+ .song .opening-art,.colophon.editorial .opening-art{aspect-ratio:16/9}
+}
+
+/* Page 2 video: preserve its original aspect ratio without cropping or distortion. */
+.song video{
+ display:block!important;
+ width:100%!important;
+ height:auto!important;
+ aspect-ratio:16 / 9!important;
+ max-height:none!important;
+ object-fit:contain!important;
+ background:#162825;
+ margin:12px 0 9px!important;
+ border:1px solid #dde0d9;
+}
+@media(max-width:800px){
+ .song video{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:16 / 9!important}
+}
+
+/* Opening video locked to a true 16:9 display box on all screens. */
+.song video{
+ width:100%!important;
+ aspect-ratio:16 / 9!important;
+ height:auto!important;
+ max-height:none!important;
+ display:block!important;
+ object-fit:contain!important;
+}
+@supports(aspect-ratio:16 / 9){
+ .song video{height:auto!important;aspect-ratio:16 / 9!important}
+}
+
+/* Section-divider leaves: soft ivory distinguishing pages 5, 24, 34, 47. */
+.book>.page[data-number="05"],.book>.page[data-number="24"],
+.book>.page[data-number="34"],.book>.page[data-number="47"],
+.turn .page[data-number="05"],.turn .page[data-number="24"],
+.turn .page[data-number="34"],.turn .page[data-number="47"]{
+ background:linear-gradient(105deg,#faf5e9 0%,#f9f3e5 50%,#f6efdf 100%)!important;
+}
+.book>.page.left[data-number="05"],.book>.page.left[data-number="24"],
+.book>.page.left[data-number="34"],.book>.page.left[data-number="47"]{
+ box-shadow:inset -10px 0 16px -10px rgba(61,53,43,.16)!important;
+}
+.book>.page.right[data-number="05"],.book>.page.right[data-number="24"],
+.book>.page.right[data-number="34"],.book>.page.right[data-number="47"]{
+ box-shadow:inset 10px 0 16px -10px rgba(61,53,43,.16)!important;
+}
+
+/* Accessible, crawler-visible index of the 38 original poems. */
+.searchable-index{max-width:1020px;margin:22px auto 38px;padding:0 30px;color:#31463e}
+.searchable-index details{border:1px solid #d9e1dc;background:#fafbf8;border-radius:10px;padding:14px 18px}
+.searchable-index summary{cursor:pointer;font-weight:700;font-size:14px;color:#305548}
+.searchable-index ol{columns:2;column-gap:35px;padding-left:23px;margin:15px 0}
+.searchable-index li{break-inside:avoid;margin:0 0 13px;font-size:12px;line-height:1.55}
+.searchable-index li span{color:#667870}
+.searchable-index li p{color:#7b827c;font-size:11px;margin:2px 0 0}
+@media(max-width:800px){.searchable-index{padding:0 15px}.searchable-index ol{columns:1}}
+
+/* Crescent-shaped page turn indicators, centered on outside page edges. */
+.book .page-crescent{
+ position:absolute;top:50%;z-index:24;transform:translateY(-50%);
+ display:flex;justify-content:center;align-items:center;
+ width:39px;height:82px;padding:0;border:1px solid #b8a77d;
+ background:linear-gradient(135deg,#efe3bb,#d7c28c);
+ color:#493d25;font-family:Georgia,serif;font-size:35px;line-height:1;
+ box-shadow:0 3px 9px rgba(29,34,30,.17);
+ cursor:pointer;transition:background .2s ease,filter .2s ease;
+}
+.book .crescent-prev{left:0;border-left:0;border-radius:0 90px 90px 0;padding-right:5px}
+.book .crescent-next{right:0;border-right:0;border-radius:90px 0 0 90px;padding-left:5px}
+.book .page-crescent:hover{background:#eddaa5;filter:brightness(1.04)}
+.book .page-crescent:focus-visible{outline:3px solid #94753b;outline-offset:3px}
+.book .page-crescent[hidden]{display:none!important}
+@media(max-width:800px){
+ .book .page-crescent{width:35px;height:76px;font-size:34px}
+ .book .crescent-prev{left:0}
+ .book .crescent-next{right:0}
+}
+
+/* Persistent recital controller remains visible while pages turn. */
+#recital-status{display:block;position:sticky;top:10px;z-index:35;margin:10px auto 8px;padding:10px 18px;border-radius:100px;border:1px solid #c4d3c6;background:#eaf1e5;color:#214836;box-shadow:0 3px 12px rgba(0,0,0,.12);font-size:13px;font-weight:700;text-align:center;max-width:95%;cursor:pointer}
+#recital-status[hidden]{display:none!important}
+
+/* One independent read-aloud button for the content of each visible page. */
+.page>section{position:relative}
+.page-read-control{position:sticky;bottom:0;z-index:8;display:flex;justify-content:center;padding:6px 0 3px;pointer-events:none}
+.page-read-control button{pointer-events:auto;background:#e8efe4;border:1px solid #a9bda9;color:#234b39;border-radius:18px;padding:7px 14px;font-size:12px;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.page-read-control button:focus-visible{outline:2px solid #355b43;outline-offset:2px}
+
+/* Make the read-aloud control available on every page, including covers and section leaves. */
+.book .page{position:relative}
+.book .page .page-read-control{
+ position:sticky!important;bottom:0!important;left:0;right:0;
+ z-index:30!important;display:flex!important;justify-content:center;
+ margin-top:-2px;padding:5px 0 2px;pointer-events:none;
+}
+.book .page .page-read-control button{
+ pointer-events:auto;display:inline-block;min-height:38px;
+ background:#e8efe4;color:#234b39;border:1px solid #a9bda9;
+ border-radius:22px;padding:8px 16px;font-size:12px;font-weight:700;
+ box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+.book .page.cover-page .page-read-control button{
+ background:#eee2bb;color:#28443b;border-color:#d0bb83;
+}
+
+/* TOC: anchored to the book's right page, never to the viewport. */
+.book #toc{position:absolute;z-index:50;left:50%;right:0;top:0;bottom:0;width:50%;height:100%;max-height:100%;background:#faf7ee;box-shadow:-8px 0 26px #13251c33;overflow-y:auto;overscroll-behavior:contain;padding:30px;}
+.book #toc[hidden]{display:none!important;}
+@media(max-width:800px){.book #toc{left:0;right:0;width:100%;padding:24px 25px;}}
+
+/* 2026-10-30: soft lavender masthead with accessible dark-gray lettering. */
+header{background:#eee7f6!important;color:#34323b!important;border-bottom:1px solid #d6c9e5!important;padding-inline:clamp(16px,3vw,40px);border-radius:0 0 12px 12px;}
+header .brand,header .brand span,header .edition,header button,header button span{color:#34323b!important;-webkit-text-fill-color:#34323b!important;text-shadow:none!important;}
+header button{font-weight:650;}
+header .sound-toggle{background:#f9f6fc!important;border:1px solid #b5a5ca!important;color:#34323b!important;}
+header button:focus-visible,header a:focus-visible{outline:3px solid #6e537f;outline-offset:3px;}
+@media(max-width:800px){header{padding-inline:14px;border-radius:0 0 9px 9px;}}
+
+/* Pages are fixed book sheets; content is fitted in JS instead of internally scrolling. */
+.book .page{overflow:hidden!important;scrollbar-width:none!important;}
+.book .page::-webkit-scrollbar{display:none!important;}
+
+/* Compact full-height reader layout, 2026-10-30. */
+@media screen{
+  html,body{margin:0;min-height:100%;overflow-x:hidden;}
+  main{margin-top:8px!important;padding-bottom:0!important;}
+  .above{display:none!important;}
+  .book-frame{height:calc(var(--book-natural-height,720px) * var(--book-viewport-scale,.9))!important;}
+  .book{height:var(--book-natural-height,720px)!important;width:calc(100% / var(--book-viewport-scale,.9))!important;transform:scale(var(--book-viewport-scale,.9))!important;transform-origin:top left!important;}
+  footer{display:none!important;}
+  @media(max-width:800px){.book-frame{--book-natural-height:740px;}}
+}
+
+/* Opening song on the second leaf: centred and visually prominent. */
+.book .page > .song{height:100%;max-width:none!important;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px 0;gap:5px;}
+.book .page > .song h1{font-size:39px!important;line-height:1.35!important;margin:5px 0!important;}
+.book .page > .song .lead{font-size:18px!important;line-height:1.65!important;margin:0!important;}
+.book .page > .song video{width:100%;max-width:520px;max-height:270px!important;aspect-ratio:16/9;object-fit:contain;margin:12px auto 7px!important;}
+.book .page > .song .caption{font-size:12px!important;line-height:1.55!important;}
+.book .page > .song .intro{font-size:15px!important;line-height:1.65!important;margin:2px 0!important;}
+.book .page > .song hr{width:85%;margin:5px auto!important;}
+@media(max-width:800px){.book .page > .song h1{font-size:35px!important}.book .page > .song video{max-height:240px!important}.book .page > .song .lead{font-size:16px!important}.book .page > .song .intro{font-size:14px!important}}
+
+/* Compact contents overlay: tighter spacing without reducing tap usability. */
+.book #toc{padding:16px 20px!important;}
+.book #toc .toc-head{font-size:10px;letter-spacing:1.5px;}
+.book #toc .toc-head button{padding:5px 8px;min-width:32px;min-height:32px;}
+.book #toc h2{font-size:19px!important;margin:11px 0 12px!important;line-height:1.4;}
+.book #toc #toc-list button{font-size:12px!important;line-height:1.35!important;padding:7px 2px!important;gap:8px!important;min-height:32px;align-items:center;}
+.book #toc #toc-list button span{font-size:10px!important;flex-shrink:0;}
+.book #toc #toc-list h3{font-size:11px!important;margin:13px 0 3px!important;line-height:1.35;}
+.book #toc #toc-list h3 button{font-size:12px!important;font-weight:650;}
+@media(max-width:800px){.book #toc{padding:14px 17px!important;}}
+
+/* Place the page read-aloud control immediately above the printed page number. */
+.book .page{position:relative!important;}
+.book .page:after{bottom:13px!important;z-index:4;pointer-events:none;}
+.book .page > .page-read-control{
+ position:absolute!important;left:0!important;right:0!important;bottom:33px!important;
+ margin:0!important;padding:0!important;z-index:32!important;
+ display:flex!important;justify-content:center;align-items:center;pointer-events:none;
+}
+.book .page > .page-read-control button{
+ pointer-events:auto!important;min-height:30px!important;padding:5px 13px!important;
+ font-size:11px!important;line-height:1.2!important;
+}
+.book .page:has(> .page-read-control)>section{padding-bottom:49px!important;box-sizing:border-box;}
+
+/* 명도재 시집 편집실 · 전 작품 공통 판형 기준 (2026-11-09)
+   신작도 별도 카드나 별도 글꼴을 사용하지 않고 이 공통 스타일을 사용한다. */
+.book .page > section.poem .poem-header{
+ font-size:10px;letter-spacing:1px;
+ padding-bottom:10px;margin-bottom:18px;
+}
+.book .page > section.poem .poem-heading{
+ display:grid;grid-template-columns:minmax(0,1fr) 104px;
+ gap:14px;align-items:center;min-height:104px;margin:0 0 18px;
+}
+.book .page > section.poem .poem-heading h2{
+ font-family:'Myeongdo Brush','Batang','Noto Serif CJK KR',serif;
+ font-size:32px;font-weight:400;line-height:1.45;margin:0;
+}
+.book .page > section.poem .poem-art{
+ width:104px;height:104px;
+}
+.book .page > section.poem .verse-columns{
+ font-family:'Batang','Noto Serif CJK KR',serif;
+ font-size:var(--verse-size,14px);
+ line-height:1.8;white-space:pre-wrap;
+ column-count:2;column-gap:24px;column-rule:1px solid #e2e6db;
+ column-fill:auto;height:var(--verse-height);
+}
+@media(max-width:800px){
+ .book .page > section.poem .poem-heading{grid-template-columns:minmax(0,1fr) 88px;gap:10px;min-height:88px}
+ .book .page > section.poem .poem-heading h2{font-size:29px}
+ .book .page > section.poem .poem-art{width:88px;height:88px}
+ .book .page > section.poem .verse-columns{column-gap:16px}
+}
+@media print{
+ .book .page > section.poem .verse-columns{height:auto;column-fill:balance}
+}
