@@ -43,14 +43,67 @@ header,header *,nav,.hero,.hero *, .brand { -webkit-user-select:none;user-select
    margin-bottom:14px;
  }
 }
+
+/* 공동 문학관 개별 시인관 통일 레이아웃 */
+:root{--paper:#f4f1e9;--ink:#2b3931;--muted:#657268;--g:#28533f;--dark:#203b32}
+body{background:var(--paper);color:var(--ink);font:16px/1.8 "Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+nav{background:#e8dfd1;color:#44382e;border-bottom:1px solid #cbbda8;padding:10px max(20px,calc((100vw - 1120px)/2))}
+nav .brand{font-family:"Batang","Nanum Myeongjo",serif;font-size:17px}
+nav .menu{gap:9px}
+nav .menu a{display:inline-block;border:1px solid #cbbca8;border-radius:5px;background:#f5f0e6;padding:4px 11px;color:#4b453a}
+nav .menu a:hover{background:#e3d6c2}
+.hero{min-height:240px;padding:34px 20px 30px}
+.hero h1{font-family:"Nanum Pen Script","Nanum Myeongjo","Batang",serif;font-size:clamp(38px,5.8vw,62px);font-weight:400;line-height:1.2;margin:8px 0 5px}
+.hero p{max-width:680px;font-size:14px;line-height:1.7;margin:9px auto 10px}
+.hero .btn{font-size:13px;padding:7px 13px;margin:4px;border-radius:4px}
+.hero .eyebrow{font-size:11px;letter-spacing:.11em}
+.wrap{max-width:1120px;padding:27px 18px}
+.heading{max-width:850px;margin:0 auto 22px}
+.heading h2{font-family:"Batang","Nanum Myeongjo",serif;font-size:clamp(24px,3.2vw,32px);margin:7px 0}
+.heading p{font-size:15px;color:#586e60;margin:7px 0}
+.heading .eyebrow{color:#806b4b;font-size:11px}
+.rule{margin:13px auto;width:54px;border-top:2px solid #b9a080}
+.museum-panel{border:1px solid #dedfd6;background:#fff;border-radius:14px;padding:26px;margin:0 auto;box-shadow:0 4px 15px rgba(36,55,41,.055)}
+.museum-intro{padding-top:30px}
+.museum-poets{padding-top:0!important}
+.museum-poets .cards{gap:16px;align-items:stretch}
+.card{border:1px solid #dedfd6;border-radius:10px;padding:23px;background:#fffcf5;box-shadow:0 6px 18px rgba(32,59,42,.09)}
+.card:nth-child(2){background:#f8f6ef}
+.card:nth-child(3){background:#fcfaf4}
+.card h3{font-size:26px;margin:4px 0}
+.card .index{font-size:12px;color:#816c4f}
+.card .works{border-top:2px solid #ded9c8;color:#43554b}
+.card a{border-radius:5px;background:#28533f;padding:10px 13px}
+.feature{background:transparent}
+.feature .wrap{padding-top:6px}
+.featuregrid{display:grid;grid-template-columns:1fr 1fr;border:1px solid #ded9c8;border-radius:10px;overflow:hidden;gap:0;background:#fffcf5;box-shadow:0 7px 20px #203b2a12}
+.featuregrid>div{padding:22px;min-width:0}
+.featuregrid>div:nth-child(2){background:#f8f6ef;border-left:2px solid #ded9c8}
+.featuregrid .art{width:100%;align-self:start;border:5px solid #f6f1e8;box-shadow:0 5px 15px #273e2c1a}
+.feature blockquote{font-size:17px;line-height:2;color:#35483d}
+.notice{background:#faf7ef;border-left:4px solid #b9a080}
+footer{background:#e7e2d7;color:#58675c;border-top:1px solid #d4cbbd;padding:26px 18px}
+@media(max-width:800px){
+ .hero{min-height:210px;padding:28px 16px 24px}
+ .hero h1{font-size:clamp(36px,9vw,51px)}
+ .hero p{font-size:13px}
+ .wrap{padding:20px 15px}
+ .museum-panel{padding:19px 15px}
+ .cards,.featuregrid{grid-template-columns:1fr}
+ .featuregrid>div:nth-child(2){border-left:0;border-top:2px solid #ded9c8}
+ .featuregrid>div{padding:16px}
+ .card{padding:19px}
+ nav{justify-content:center;text-align:center}
+ nav .menu{justify-content:center;flex-wrap:wrap}
+}
 </style></head><body><nav><div class="brand">明道齋 · 월촌역 사람들</div><div class="menu"><a href="#poets">세 시인</a><a href="#featured">월촌역의 시</a><a href="#guide">감상 안내</a></div></nav><header class="hero"><div><div class="eyebrow">MYEONGDOJAE DIGITAL LITERARY MUSEUM</div><h1>월촌역 사람들</h1><p>같은 공간에 모여 서로 다른 삶의 시간을 시로 남기는 세 시인. 시 원문과 문학평론, 낭독을 한 자리에서 만납니다.</p><a class="btn" href="#poets">세 시인 만나기</a><a class="btn outline" href="#featured">대표 시 감상</a></div></header><main>
-<section class="wrap"><div class="heading"><div class="eyebrow">ABOUT THE LITERARY MUSEUM</div><h2>세 사람의 시, 하나의 문학관</h2><div class="rule"></div><p>이성두·전진식·곽의영 시인의 작품을 모아 전하는 명도재의 온라인 문학관입니다. 각각의 문학관에서 작품의 원문을 읽고 해설을 살피며, 음성 낭독을 감상할 수 있습니다.</p></div></section>
-<section class="wrap" id="poets" style="padding-top:16px"><div class="heading"><div class="eyebrow">THREE POETS</div><h2>시인의 방으로 들어가다</h2><div class="rule"></div><p>한 편 한 편의 원문과 상세 해설은 시인별 문학관에서 감상할 수 있습니다.</p></div><div class="cards">
-<article class="card"><div class="index">01 · POETRY HALL · 등록 작품 8편</div><h3>이성두 시인</h3><p>기억과 가족, 삶의 흔적을 되돌아보는 서정의 시선</p><div class="works">『별꽃은 피고 지고』 · 「무경계」 외 작품 감상</div><a href="./lee-seongdu.html">이성두 문학관 입장 →</a></article>
-<article class="card"><div class="index">02 · POETRY HALL · 등록 작품 14편</div><h3>전진식 시인</h3><p>계절과 일상의 사물 속에서 마음의 결을 발견하는 언어</p><div class="works">「가을 타기」 · 「뿌리」 외 작품 감상</div><a href="./jeon-jinsik.html">전진식 문학관 입장 →</a></article>
-<article class="card"><div class="index">03 · POETRY HALL · 등록 작품 7편</div><h3>곽의영 시인</h3><p>가족의 사랑과 그리움, 견딤의 시간을 노래하는 서정</p><div class="works">「하나뿐인 예쁜 딸아」 · 「막걸리를 마시며」 등</div><a href="./gwak-uiyeong.html">곽의영 문학관 입장 →</a></article>
+<section class="wrap museum-intro"><div class="museum-panel"><div class="heading"><div class="eyebrow">ABOUT THE LITERARY MUSEUM</div><h2>세 사람의 시, 하나의 문학관</h2><div class="rule"></div><p>이성두·전진식·곽의영 시인의 작품을 모아 전하는 명도재의 온라인 문학관입니다. 각각의 문학관에서 작품의 원문을 읽고 해설을 살피며, 음성 낭독을 감상할 수 있습니다.</p></div></div></section>
+<section class="wrap museum-poets" id="poets"><div class="heading"><div class="eyebrow">THREE POETS</div><h2>시인의 방으로 들어가다</h2><div class="rule"></div><p>한 편 한 편의 원문과 상세 해설은 시인별 문학관에서 감상할 수 있습니다.</p></div><div class="cards">
+<article class="card"><div class="index">01 · POETRY HALL · 등록 작품 12편</div><h3>이성두 시인</h3><p>기억과 가족, 삶의 흔적을 되돌아보는 서정의 시선</p><div class="works">『별꽃은 피고 지고』 · 「무경계」 외 작품 감상</div><a href="./lee-seongdu.html">이성두 문학관 입장 →</a></article>
+<article class="card"><div class="index">02 · POETRY HALL · 등록 작품 23편</div><h3>전진식 시인</h3><p>계절과 일상의 사물 속에서 마음의 결을 발견하는 언어</p><div class="works">「가을 타기」 · 「뿌리」 외 작품 감상</div><a href="./jeon-jinsik.html">전진식 문학관 입장 →</a></article>
+<article class="card"><div class="index">03 · POETRY HALL · 등록 작품 13편</div><h3>곽의영 시인</h3><p>가족의 사랑과 그리움, 견딤의 시간을 노래하는 서정</p><div class="works">「하나뿐인 예쁜 딸아」 · 「막걸리를 마시며」 등</div><a href="./gwak-uiyeong.html">곽의영 문학관 입장 →</a></article>
 </div></section>
-<section class="feature" id="featured"><div class="wrap"><div class="heading"><div class="eyebrow">A POEM AT WOLCHON STATION</div><h2>월촌역 카페의 빈칸</h2><div class="rule"></div><p>이성두 시인 「빈칸」 · 월촌역이라는 장소와 사람의 만남을 잇는 시</p></div><div class="featuregrid"><div class="art" role="img" aria-label="지하철역과 지하철, 오가는 사람들이 화려한 모자이크와 스테인드글라스 색채로 표현된 시화"><img src="./assets/wolchon-mosaic-station.svg" alt="모자이크 빛으로 표현한 월촌역의 사람들, 지하철 승강장과 열차" loading="eager" decoding="async" onerror="this.onerror=null;this.src='./assets/wolchon-mosaic-station.svg'" /></div><div><blockquote>월촌역 7번 출구 스타벅스
+<section class="feature" id="featured"><div class="wrap"><div class="museum-panel"><div class="heading"><div class="eyebrow">A POEM AT WOLCHON STATION</div><h2>월촌역 카페의 빈칸</h2><div class="rule"></div><p>이성두 시인 「빈칸」 · 월촌역이라는 장소와 사람의 만남을 잇는 시</p></div><div class="featuregrid"><div class="art" role="img" aria-label="지하철역과 지하철, 오가는 사람들이 화려한 모자이크와 스테인드글라스 색채로 표현된 시화"><img src="./assets/wolchon-mosaic-station.svg" alt="모자이크 빛으로 표현한 월촌역의 사람들, 지하철 승강장과 열차" loading="eager" decoding="async" onerror="this.onerror=null;this.src='./assets/wolchon-mosaic-station.svg'" /></div><div><blockquote>월촌역 7번 출구 스타벅스
 월요일의 남자와
 차 한 잔 비우고
 잃어버린 말들
@@ -67,8 +120,8 @@ header,header *,nav,.hero,.hero *, .brand { -webkit-user-select:none;user-select
 차 한 잔
 다 비우고 나면
 어느덧 채워진
-빈칸 하나</blockquote><small>「빈칸」 · 이성두</small><div style="margin-top:18px"><button class="btn" id="readPoem" type="button">▶ 시 낭독 듣기</button><button class="btn outline" id="stopPoem" type="button" style="color:#315144;border-color:#97aa9b">■ 정지</button><p id="readStatus" aria-live="polite" style="color:#6b7a6e;font-size:13px">기기의 한국어 음성으로 낭독합니다.</p></div></div></div></div></section>
-<section class="wrap" id="guide"><div class="heading"><div class="eyebrow">VISITOR GUIDE</div><h2>문학관 감상 안내</h2><div class="rule"></div></div><div class="notice"><strong>이용 안내</strong><p>시인별 입장 버튼을 눌러 각 문학관의 시 원문과 작품 해설을 감상하세요. 음성 낭독은 브라우저의 한국어 음성 합성 기능을 사용하므로 기기별 음질과 음성 종류가 다를 수 있습니다.</p><p>원문과 작품 해설은 기존 등록 자료를 기준으로 유지합니다. 시 원문은 각 시인의 저작물입니다.</p></div></section></main>
+빈칸 하나</blockquote><small>「빈칸」 · 이성두</small><div style="margin-top:18px"><button class="btn" id="readPoem" type="button">▶ 시 낭독 듣기</button><button class="btn outline" id="stopPoem" type="button" style="color:#315144;border-color:#97aa9b">■ 정지</button><p id="readStatus" aria-live="polite" style="color:#6b7a6e;font-size:13px">기기의 한국어 음성으로 낭독합니다.</p></div></div></div></div></div></section>
+<section class="wrap museum-guide" id="guide"><div class="museum-panel"><div class="heading"><div class="eyebrow">VISITOR GUIDE</div><h2>문학관 감상 안내</h2><div class="rule"></div></div><div class="notice"><strong>이용 안내</strong><p>시인별 입장 버튼을 눌러 각 문학관의 시 원문과 작품 해설을 감상하세요. 음성 낭독은 브라우저의 한국어 음성 합성 기능을 사용하므로 기기별 음질과 음성 종류가 다를 수 있습니다.</p><p>원문과 작품 해설은 기존 등록 자료를 기준으로 유지합니다. 시 원문은 각 시인의 저작물입니다.</p></div></div></section></main>
 <footer>월촌역 사람들 디지털 문학관 · 기획 및 웹 제작 명도재(明道齋) 이명우<br>이성두 · 전진식 · 곽의영 | © 각 시 원문 저작권자</footer>
 <script>'use strict';const poem=`월촌역 7번 출구 스타벅스
 월요일의 남자와
